@@ -152,7 +152,7 @@ const applyTone = (syllable, toneKey) => {
     }
   }
 
-  // Quy tắc 3: Các trường hợp còn lại, đặt vào nguyên âm đứng đầu
+  // Quy tắc 3: Các trường hợp còn lại, đặt vào nguyên âm đứng đầu ----
   if (targetIndex === -1) {
     targetIndex = vowelsInSyllable[0]?.index;
   }
@@ -202,7 +202,7 @@ const INITIAL_WORDS = [
   "trời",
 ];
 
-// =====================================
+// =========================================
 // UI PHỤ TRỢ===============================
 // =====================================
 const Section = ({ title, children }) => (
