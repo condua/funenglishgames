@@ -554,7 +554,7 @@ export default function SpellingApp() {
             )}
           </div>
 
-          {/* Cột phải: Gợi ý & Mẹo */}
+          {/* Cột phải: Gợi ý & Mẹo -----*/}
           <div className="space-y-6">
             <Section title="Gợi ý cho phụ huynh">
               <ul className="list-disc pl-5 space-y-2 text-slate-700">
