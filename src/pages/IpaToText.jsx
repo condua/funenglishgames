@@ -262,11 +262,10 @@ You must return ONLY a valid, raw JSON object. Do NOT wrap the JSON in markdown 
     <div className="flex items-center gap-3 bg-white p-3 rounded-xl shadow-sm border border-gray-100">
       <button
         onClick={() => handleSpeak(text)}
-        className={`p-2.5 rounded-lg flex items-center justify-center transition-colors shadow-sm ${
-          isPlaying
-            ? "bg-red-100 text-red-600 hover:bg-red-200"
-            : "bg-indigo-100 text-indigo-600 hover:bg-indigo-200"
-        }`}
+        className={`p-2.5 rounded-lg flex items-center justify-center transition-colors shadow-sm ${isPlaying
+          ? "bg-red-100 text-red-600 hover:bg-red-200"
+          : "bg-indigo-100 text-indigo-600 hover:bg-indigo-200"
+          }`}
         title={isPlaying ? "Dừng đọc" : title}
       >
         {isPlaying ? (
@@ -528,13 +527,12 @@ You must return ONLY a valid, raw JSON object. Do NOT wrap the JSON in markdown 
             <div className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100 text-center relative overflow-hidden">
               {/* Score Circle */}
               <div
-                className={`w-24 h-24 mx-auto rounded-full flex items-center justify-center border-4 mb-4 ${
-                  accuracy >= 80
-                    ? "border-green-500 text-green-600"
-                    : accuracy >= 50
-                      ? "border-yellow-500 text-yellow-600"
-                      : "border-red-500 text-red-600"
-                }`}
+                className={`w-24 h-24 mx-auto rounded-full flex items-center justify-center border-4 mb-4 ${accuracy >= 80
+                  ? "border-green-500 text-green-600"
+                  : accuracy >= 50
+                    ? "border-yellow-500 text-yellow-600"
+                    : "border-red-500 text-red-600"
+                  }`}
               >
                 <span className="text-3xl font-bold">{accuracy}%</span>
               </div>
@@ -568,11 +566,10 @@ You must return ONLY a valid, raw JSON object. Do NOT wrap the JSON in markdown 
                     >
                       {/* Word User Typed */}
                       <span
-                        className={`px-1 rounded cursor-help ${
-                          item.isCorrect
-                            ? "text-green-700 bg-green-50 border-b-2 border-green-200"
-                            : "text-red-600 bg-red-50 border-b-2 border-red-200 line-through decoration-red-400"
-                        }`}
+                        className={`px-1 rounded cursor-help ${item.isCorrect
+                          ? "text-green-700 bg-green-50 border-b-2 border-green-200"
+                          : "text-red-600 bg-red-50 border-b-2 border-red-200 line-through decoration-red-400"
+                          }`}
                       >
                         {item.user || "___"}
                       </span>
@@ -647,7 +644,7 @@ You must return ONLY a valid, raw JSON object. Do NOT wrap the JSON in markdown 
         )}
       </main>
 
-      {/* Footer info */}
+      {/* Footer info--- */}
       <footer className="absolute bottom-0 w-full text-center py-4 text-xs text-gray-400 border-t border-gray-100 bg-gray-50">
         Powered by Gemini AI • React & Tailwind
       </footer>
