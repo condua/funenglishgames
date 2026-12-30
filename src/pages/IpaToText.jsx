@@ -644,7 +644,7 @@ You must return ONLY a valid, raw JSON object. Do NOT wrap the JSON in markdown 
         )}
       </main>
 
-      {/* Footer info--- */}
+      {/* Footer info------- */}
       <footer className="absolute bottom-0 w-full text-center py-4 text-xs text-gray-400 border-t border-gray-100 bg-gray-50">
         Powered by Gemini AI • React & Tailwind
       </footer>
